@@ -1,0 +1,9 @@
+*.log
+*.pyc
+__pycache__/
+logs/
+.env
+config/proxies.txt
+config/forums.txt
+*.db
+.DS_Store

@@ -1,0 +1,34 @@
+# DarkNexus master configuration
+panel_port: 8080
+jwt_secret: "CHANGE_THIS_TO_RANDOM_STRING"
+
+# Cryptocurrency payment settings
+payment:
+  xmr_address: "YOUR_XMR_ADDRESS"
+  ltc_address: "YOUR_LTC_ADDRESS"
+  price_usd_per_month: 15
+
+# VPN settings
+vpn:
+  wireguard:
+    interface: wg0
+    subnet: "10.0.0.0/24"
+    port: 51820
+  openvpn:
+    port: 1194
+    proto: udp
+  shadowtls:
+    port: 8443
+    tls_host: "www.microsoft.com"
+
+# Proxy & fronting
+proxy:
+  front_domains:
+    - "cloudflare.com"
+    - "fastly.net"
+  residential_proxies_file: "config/proxies.txt"
+
+# Marketing
+marketing:
+  forum_list: "config/forums.txt"
+  captcha_service_key: "YOUR_2CAPTCHA_KEY"
